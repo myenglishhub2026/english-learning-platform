@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Classes - English Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Classes</h1>
+        <p>Manage your English classes</p>
+        <button id="back-button" type="button">Back to Dashboard</button>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Create a New Class</h2>
+
+            <form id="class-form">
+                <div>
+                    <label for="class-name">Class Name</label>
+                    <input
+                        type="text"
+                        id="class-name"
+                        placeholder="Enter class name"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Create Class</button>
+            </form>
+
+            <p id="class-message"></p>
+        </section>
+
+        <section class="welcome">
+            <h2>My Class List</h2>
+            <div id="class-list">
+                Loading classes...
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        English Learning Platform © 2026
+    </footer>
+
+    <script type="module" src="js/supabase.js"></script>
+    <script type="module" src="js/my-classes.js"></script>
+
+</body>
+</html>

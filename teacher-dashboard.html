@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - English Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Teacher Dashboard</h1>
+        <p>English Learning Platform</p>
+        <button id="logout-button" type="button">Log out</button>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome, Teacher!</h2>
+            <p id="teacher-name">Loading your account...</p>
+
+            <div class="actions">
+                <button id="classes-button" type="button">
+                    My Classes
+                </button>
+
+                <button id="students-button" type="button">
+                    My Students
+                </button>
+            </div>
+
+            <p id="dashboard-message"></p>
+        </section>
+    </main>
+
+    <footer>
+        English Learning Platform © 2026
+    </footer>
+
+    <script type="module" src="js/supabase.js"></script>
+    <script type="module" src="js/teacher-dashboard.js"></script>
+
+</body>
+</html>

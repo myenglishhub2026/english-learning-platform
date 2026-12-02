@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activate Account - English Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>English Learning Platform</h1>
+        <p>Activate your student account</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Set Your Password</h2>
+            <p>Please create a password for your account.</p>
+
+            <form id="password-form">
+                <div>
+                    <label for="new-password">New Password</label>
+                    <input
+                        type="password"
+                        id="new-password"
+                        placeholder="Enter your new password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="confirm-password">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        placeholder="Confirm your new password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Activate Account</button>
+            </form>
+
+            <p id="activation-message"></p>
+        </section>
+    </main>
+
+    <footer>English Learning Platform © 2026</footer>
+
+    <script type="module" src="js/supabase.js"></script>
+    <script type="module" src="js/accept-invitation.js"></script>
+</body>
+</html>

@@ -1,4 +1,3 @@
-
 // Get the language button
 const languageButton = document.querySelector("#language-toggle");
 
@@ -36,17 +35,3 @@ languageButton.addEventListener("click", function () {
 
 // Display the default language
 changeLanguage("en");
-
-// Student login button
-const studentButton = document.querySelector(".student");
-
-studentButton.addEventListener("click", function () {
-    alert("Welcome, Student!");
-});
-
-// Teacher login button
-const teacherButton = document.querySelector(".teacher");
-
-teacherButton.addEventListener("click", function () {
-    alert("Welcome, Teacher!");
-});

@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Students - English Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Students</h1>
+        <p>Manage your students</p>
+        <button id="back-button" type="button">Back to Dashboard</button>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Add a Student to a Class</h2>
+
+            <form id="student-form">
+                <div>
+                    <label for="student-email">Student Email</label>
+                    <input
+                        type="email"
+                        id="student-email"
+                        placeholder="Enter student email"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="class-select">Select Class</label>
+                    <select id="class-select" required>
+                        <option value="">Loading classes...</option>
+                    </select>
+                </div>
+
+                <button type="submit">Add Student</button>
+            </form>
+
+            <p id="student-message"></p>
+        </section>
+
+        <section class="welcome">
+            <h2>My Students</h2>
+            <div id="student-list">
+                Loading students...
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        English Learning Platform © 2026
+    </footer>
+
+    <script type="module" src="js/supabase.js"></script>
+    <script type="module" src="js/my-students.js"></script>
+
+</body>
+</html>
