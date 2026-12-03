@@ -48,10 +48,14 @@ loginForm.addEventListener("submit", async function (event) {
             throw new Error("Your account role is not valid.");
         }
 
-        const roleName = profile.role === "teacher" ? "Teacher" : "Student";
+        loginMessage.textContent = "Login successful! Redirecting...";
 
-        loginMessage.textContent =
-            "Login successful! Your role is: " + roleName;
+        // Redirect according to user role
+        if (profile.role === "teacher") {
+            window.location.href = "./teacher-dashboard.html";
+        } else {
+            window.location.href = "./student-dashboard.html";
+        }
 
     } catch (error) {
         loginMessage.textContent = "Login failed: " + error.message;
