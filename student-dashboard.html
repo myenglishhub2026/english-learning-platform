@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - English Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Dashboard</h1>
+        <p>Welcome to your English Learning Space!</p>
+        <button id="logout-button" type="button">Logout</button>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>My Classes</h2>
+            <div id="class-list">
+                Loading your classes...
+            </div>
+            <p id="dashboard-message"></p>
+        </section>
+    </main>
+
+    <footer>
+        English Learning Platform © 2026
+    </footer>
+
+    <script type="module" src="js/supabase.js"></script>
+    <script type="module" src="js/student-dashboard.js"></script>
+
+</body>
+</html>
