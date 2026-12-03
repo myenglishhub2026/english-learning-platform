@@ -53,7 +53,7 @@ async function loadClasses() {
 
     const { data: classes, error } = await supabase
         .from("classes")
-        .select("id, class_name, created_at")
+        .select("id, class_name, class_code, created_at")
         .eq("teacher_id", currentTeacher.id)
         .order("created_at", { ascending: false });
 
@@ -74,11 +74,15 @@ async function loadClasses() {
         const classTitle = document.createElement("h3");
         classTitle.textContent = classItem.class_name;
 
-        const classId = document.createElement("p");
-        classId.textContent = "Class ID: " + classItem.id;
+        const classCode = document.createElement("p");
+classCode.textContent = "Class Code: " + classItem.class_code;
 
-        classCard.appendChild(classTitle);
-        classCard.appendChild(classId);
+const classId = document.createElement("p");
+classId.textContent = "Class ID: " + classItem.id;
+
+classCard.appendChild(classTitle);
+classCard.appendChild(classCode);
+classCard.appendChild(classId);
 
         classList.appendChild(classCard);
     });
