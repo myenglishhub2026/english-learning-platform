@@ -12,42 +12,29 @@
 
     <header>
         <h1>My Students</h1>
-        <p>Manage your students</p>
+        <p>Manage your students and review class requests</p>
         <button id="back-button" type="button">Back to Dashboard</button>
     </header>
 
     <main>
         <section class="welcome">
-            <h2>Add a Student to a Class</h2>
+            <h2>Select a Class</h2>
 
-            <form id="student-form">
-                <div>
-                    <label for="student-email">Student Email</label>
-                    <input
-                        type="email"
-                        id="student-email"
-                        placeholder="Enter student email"
-                        required
-                    >
-                </div>
-
-                <div>
-                    <label for="class-select">Select Class</label>
-                    <select id="class-select" required>
-                        <option value="">Loading classes...</option>
-                    </select>
-                </div>
-
-                <button type="submit">Add Student</button>
-            </form>
+            <div>
+                <label for="class-select">Choose Class</label>
+                <select id="class-select">
+                    <option value="">Loading classes...</option>
+                </select>
+            </div>
 
             <p id="student-message"></p>
         </section>
 
         <section class="welcome">
-            <h2>My Students</h2>
+            <h2>Student Requests and Enrolments</h2>
+
             <div id="student-list">
-                Loading students...
+                Select a class to view students.
             </div>
         </section>
     </main>
